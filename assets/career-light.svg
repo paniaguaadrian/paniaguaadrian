@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 698" width="800" height="698" role="img" aria-labelledby="t">
+  <title id="t">Career timeline. Gamestry: Product Manager and Production Lead, August 2016 to March 2020. Travelport: Software Engineer, August 2016 to June 2021; Technical Lead and Product Owner, June 2021 to June 2024. Payment Innovation Hub: Technical Innovation Product Manager, June 2024 to November 2025. Oysho (Inditex): Senior Product Manager and Product Lead, November 2025 to Present.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .company { font-size: 36px; font-weight: 800; fill: #1f2328; }
+    .role { font-size: 29px; font-weight: 600; fill: #8250df; }
+    .dates { font-size: 27px; fill: #59636e; }
+    .bg { fill: #f6f8fa; stroke: #d1d9e0; }
+    .rail { stroke: #d1d9e0; stroke-width: 4; }
+    .node { fill: #f6f8fa; stroke: #8250df; stroke-width: 5; }
+    .now { fill: #8250df; }
+    .ring { fill: none; stroke: #8250df; stroke-width: 3; opacity: .4; animation: ring 3s ease-in-out infinite; }
+    .spark { fill: #8250df; animation: travel 6s ease-in-out infinite; }
+    @keyframes ring { 50% { opacity: 0; } }
+    @keyframes travel { from { transform: translateY(0); } to { transform: translateY(518px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .spark { display: none; } }
+  </style>
+  <rect class="bg" x="1" y="1" width="798" height="696" rx="18"/>
+  <g aria-hidden="true">
+    <path class="rail" d="M48 48 V566"/>
+    <circle class="spark" cx="48" cy="48" r="6"/>
+    <circle class="node" cx="48" cy="48" r="11"/>
+    <circle class="node" cx="48" cy="194" r="11"/>
+    <circle class="node" cx="48" cy="420" r="11"/>
+    <circle class="ring" cx="48" cy="566" r="20"/>
+    <circle class="now" cx="48" cy="566" r="11"/>
+  </g>
+  <text class="company" x="90" y="60">Gamestry</text>
+  <text class="role" x="90" y="102">Product Manager and Production Lead</text>
+  <text class="dates" x="90" y="138">August 2016 – March 2020</text>
+  <text class="company" x="90" y="206">Travelport</text>
+  <text class="role" x="90" y="248">Software Engineer</text>
+  <text class="dates" x="90" y="284">August 2016 – June 2021</text>
+  <text class="role" x="90" y="328">Technical Lead and Product Owner</text>
+  <text class="dates" x="90" y="364">June 2021 – June 2024</text>
+  <text class="company" x="90" y="432">Payment Innovation Hub</text>
+  <text class="role" x="90" y="474">Technical Innovation Product Manager</text>
+  <text class="dates" x="90" y="510">June 2024 – November 2025</text>
+  <text class="company" x="90" y="578">Oysho (Inditex)</text>
+  <text class="role" x="90" y="620">Senior Product Manager and Product Lead</text>
+  <text class="dates" x="90" y="656">November 2025 – Present</text>
+</svg>
