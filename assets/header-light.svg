@@ -4,7 +4,7 @@
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .name { font-size: 68px; font-weight: 800; fill: #1f2328; }
     .role { font-size: 34px; font-weight: 600; fill: #6639ba; }
-    .past { font-size: 27px; fill: #59636e; }
+    .past { font-size: 32px; fill: #59636e; }
     .bg { fill: #f6f8fa; stroke: #d1d9e0; }
     .link { stroke: #8250df; stroke-width: 2; fill: none; opacity: .35; stroke-dasharray: 6 8; animation: flow 6s linear infinite; }
     .node { fill: #8250df; animation: pulse 4s ease-in-out infinite; }

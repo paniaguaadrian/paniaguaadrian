@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 738" width="800" height="738" role="img" aria-labelledby="t">
+  <title id="t">AI competitive intelligence product built with LLMs, Feedly and n8n: time to insight went from 4 weeks to 2 days. How I work with AI: LLM-based product features, Prompt design, Workflow automation (n8n), AI-assisted research (Feedly AI, Perplexity).</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; font-size: 32px; }
+    .bg { fill: #f6f8fa; stroke: #d1d9e0; }
+    .h { font-weight: 800; fill: #8250df; font-size: 34px; }
+    .chip { fill: #ffffff; stroke: #d1d9e0; stroke-width: 2; }
+    .muted { fill: #59636e; }
+    .big { font-size: 56px; font-weight: 800; }
+    .before { fill: #d1d9e0; }
+    .after { fill: #8250df; animation: pulse 3s ease-in-out infinite; }
+    .dot { fill: #8250df; }
+    @keyframes pulse { 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="bg" x="1" y="1" width="798" height="736" rx="18"/>
+  <text class="h" x="40" y="62">AI product I built</text>
+  <text x="40" y="108">Competitive intelligence with LLMs</text>
+  <text class="big" x="40" y="186">4 weeks → 2 days</text>
+  <text class="muted" x="40" y="232">time to insight</text>
+  <text class="muted" x="40" y="292">Before</text>
+  <rect class="before" x="180" y="270" width="580" height="24" rx="12"/>
+  <text class="muted" x="40" y="340">After</text>
+  <rect class="after" x="180" y="318" width="58" height="24" rx="12"/>
+  <text class="muted" x="40" y="398">Built with LLMs, Feedly and n8n</text>
+  <text class="h" x="40" y="486">How I work with AI</text>
+  <circle class="dot" cx="50" cy="529" r="8"/>
+  <text x="76" y="540">LLM-based product features</text>
+  <circle class="dot" cx="50" cy="581" r="8"/>
+  <text x="76" y="592">Prompt design</text>
+  <circle class="dot" cx="50" cy="633" r="8"/>
+  <text x="76" y="644">Workflow automation (n8n)</text>
+  <circle class="dot" cx="50" cy="685" r="8"/>
+  <text x="76" y="696">AI-assisted research (Feedly AI, Perplexity)</text>
+</svg>

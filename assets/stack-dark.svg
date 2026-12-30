@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 888" width="800" height="888" role="img" aria-labelledby="t">
+  <title id="t">Stack and skills. Product: Product discovery, Roadmapping, Experimentation &amp; A/B testing, Product analytics, User research, Go-to-market, Backlog prioritisation. Engineering: React, Node.js, TypeScript, Java, Spring Boot, SQL, Microservices, Micro frontends, Google Cloud, Azure. AI: LLM features, Prompt design, n8n, Feedly AI, Perplexity, Hugging Face.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; font-size: 32px; }
+    .bg { fill: #151b23; stroke: #3d444d; }
+    .h { font-weight: 800; fill: #ab7df8; font-size: 34px; }
+    .chip { fill: #0d1117; stroke: #3d444d; stroke-width: 2; }
+    .chip { animation: glow 6s ease-in-out infinite; }
+    @keyframes glow { 50% { stroke: #ab7df8; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="bg" x="1" y="1" width="798" height="886" rx="18"/>
+  <text class="h" x="40" y="62">Product</text>
+  <rect class="chip" x="40" y="86" width="338" height="56" rx="28"/>
+  <text x="209" y="125" text-anchor="middle">Product discovery</text>
+  <rect class="chip" x="392" y="86" width="232" height="56" rx="28"/>
+  <text x="508" y="125" text-anchor="middle">Roadmapping</text>
+  <rect class="chip" x="40" y="156" width="548" height="56" rx="28"/>
+  <text x="314" y="195" text-anchor="middle">Experimentation &amp; A/B testing</text>
+  <rect class="chip" x="40" y="226" width="338" height="56" rx="28"/>
+  <text x="209" y="265" text-anchor="middle">Product analytics</text>
+  <rect class="chip" x="392" y="226" width="268" height="56" rx="28"/>
+  <text x="526" y="265" text-anchor="middle">User research</text>
+  <rect class="chip" x="40" y="296" width="250" height="56" rx="28"/>
+  <text x="165" y="335" text-anchor="middle">Go-to-market</text>
+  <rect class="chip" x="304" y="296" width="425" height="56" rx="28"/>
+  <text x="516.5" y="335" text-anchor="middle">Backlog prioritisation</text>
+  <text class="h" x="40" y="418">Engineering</text>
+  <rect class="chip" x="40" y="442" width="128" height="56" rx="28"/>
+  <text x="104" y="481" text-anchor="middle">React</text>
+  <rect class="chip" x="182" y="442" width="162" height="56" rx="28"/>
+  <text x="263" y="481" text-anchor="middle">Node.js</text>
+  <rect class="chip" x="358" y="442" width="215" height="56" rx="28"/>
+  <text x="465.5" y="481" text-anchor="middle">TypeScript</text>
+  <rect class="chip" x="587" y="442" width="110" height="56" rx="28"/>
+  <text x="642" y="481" text-anchor="middle">Java</text>
+  <rect class="chip" x="40" y="512" width="232" height="56" rx="28"/>
+  <text x="156" y="551" text-anchor="middle">Spring Boot</text>
+  <rect class="chip" x="286" y="512" width="92" height="56" rx="28"/>
+  <text x="332" y="551" text-anchor="middle">SQL</text>
+  <rect class="chip" x="392" y="512" width="268" height="56" rx="28"/>
+  <text x="526" y="551" text-anchor="middle">Microservices</text>
+  <rect class="chip" x="40" y="582" width="302" height="56" rx="28"/>
+  <text x="191" y="621" text-anchor="middle">Micro frontends</text>
+  <rect class="chip" x="356" y="582" width="250" height="56" rx="28"/>
+  <text x="481" y="621" text-anchor="middle">Google Cloud</text>
+  <rect class="chip" x="620" y="582" width="128" height="56" rx="28"/>
+  <text x="684" y="621" text-anchor="middle">Azure</text>
+  <text class="h" x="40" y="704">AI</text>
+  <rect class="chip" x="40" y="728" width="250" height="56" rx="28"/>
+  <text x="165" y="767" text-anchor="middle">LLM features</text>
+  <rect class="chip" x="304" y="728" width="268" height="56" rx="28"/>
+  <text x="438" y="767" text-anchor="middle">Prompt design</text>
+  <rect class="chip" x="586" y="728" width="92" height="56" rx="28"/>
+  <text x="632" y="767" text-anchor="middle">n8n</text>
+  <rect class="chip" x="40" y="798" width="198" height="56" rx="28"/>
+  <text x="139" y="837" text-anchor="middle">Feedly AI</text>
+  <rect class="chip" x="252" y="798" width="215" height="56" rx="28"/>
+  <text x="359.5" y="837" text-anchor="middle">Perplexity</text>
+  <rect class="chip" x="481" y="798" width="250" height="56" rx="28"/>
+  <text x="606" y="837" text-anchor="middle">Hugging Face</text>
+</svg>
